@@ -487,8 +487,8 @@ export default function HomePage() {
 
               {cartItems.length === 0 ? (
                 <p className="py-12 text-center text-sm text-zinc-400">
-                  Tu carrito está vacío. Agrega una prenda para comprar o enviar por
-                  WhatsApp.
+                  Tu carrito está vacío. Agrega una prenda para enviar tu pedido
+                  por WhatsApp.
                 </p>
               ) : (
                 <ul className="mt-4 divide-y divide-white/10">
@@ -554,14 +554,6 @@ export default function HomePage() {
               >
                 Pedir por WhatsApp
               </a>
-
-              <Link
-                href="/cart"
-                onClick={() => setCartOpen(false)}
-                className="block w-full bg-[#ff2a85] py-3 text-center text-xs font-black tracking-[0.2em] uppercase text-white hover:bg-[#ff4796] transition-colors"
-              >
-                Comprar / Ir al Carrito
-              </Link>
             </div>
           </div>
         </div>
@@ -809,30 +801,19 @@ export default function HomePage() {
                       {isOutOfStock ? "AGOTADO" : "Agregar al Carrito"}
                     </button>
 
-                    <div className="grid grid-cols-2 gap-2">
-                      <Link
-                        href="/cart"
-                        onClick={() => handleAddToCart(item)}
-                        className={`border border-[#ffd500]/50 bg-[#ffd500]/10 py-2 text-center text-[11px] font-black tracking-[0.14em] uppercase text-[#ffd500] hover:bg-[#ffd500]/20 transition-colors ${
-                          isOutOfStock ? "pointer-events-none opacity-40" : ""
-                        }`}
-                      >
-                        Comprar
-                      </Link>
-                      <a
-                        href={buildWhatsAppUrl({
-                          title,
-                          price,
-                          size: activeSize,
-                          color: activeColor,
-                        })}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="border border-emerald-400/50 bg-emerald-500/10 py-2 text-center text-[11px] font-black tracking-[0.14em] uppercase text-emerald-300 hover:bg-emerald-500/20 transition-colors"
-                      >
-                        WhatsApp
-                      </a>
-                    </div>
+                    <a
+                      href={buildWhatsAppUrl({
+                        title,
+                        price,
+                        size: activeSize,
+                        color: activeColor,
+                      })}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block w-full border border-emerald-400/50 bg-emerald-500/10 py-2.5 text-center text-[11px] font-black tracking-[0.16em] uppercase text-emerald-300 hover:bg-emerald-500/20 transition-colors"
+                    >
+                      WhatsApp
+                    </a>
                   </div>
                 </article>
               );

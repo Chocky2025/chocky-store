@@ -42,12 +42,12 @@ interface CartItem {
   maxStock: number;
 }
 
-const CATALOGO_PAWER_RESPALDO: ProductoTienda[] = [
+const CATALOGO_RESPALDO: ProductoTienda[] = [
   {
     _id: "chockystore-hoodie-01",
     title: "CHOCKYSTORE BACKSTAGE HOODIE",
     price: 85,
-    tag: "PAWER DROP",
+    tag: "STREETWEAR",
     category: "HOMBRE",
     garmentType: "HOODIE",
     sizes: ["S", "M", "L", "XL"],
@@ -198,7 +198,7 @@ function getStockInfo(item: ProductoTienda) {
 
 export default function HomePage() {
   const [productos, setProductos] = useState<ProductoTienda[]>(
-    CATALOGO_PAWER_RESPALDO
+    CATALOGO_RESPALDO
   );
   const [loadingSanity, setLoadingSanity] = useState<boolean>(false);
   const [categoryFilter, setCategoryFilter] = useState<CategoryFilter>("TODOS");
@@ -601,13 +601,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Catálogo estilo Pawer con prenda, género, colores, tallas y stock */}
+      {/* Catálogo con prenda, género, colores, tallas y stock */}
       <section id="catalogo" className="mx-auto max-w-6xl py-16 px-5">
         <div className="mb-8 flex flex-col gap-4">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="text-xs font-bold tracking-[0.22em] uppercase text-[#ff2a85]">
-                Drop Pawer • Stock en Tiempo Real
+                STREETWEAR • REAL-TIME STOCK
               </p>
               <h2 className="mt-1 text-3xl sm:text-4xl font-black tracking-tight uppercase">
                 Catálogo {categoryFilter !== "TODOS" ? `• ${categoryFilter}` : ""}{" "}

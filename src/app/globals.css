@@ -19,74 +19,49 @@
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
-@keyframes chockyFadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(14px) scale(0.985);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+.estrella-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
 }
 
-@keyframes chockyFadeIn {
-  from {
-    opacity: 0;
+.estrella-svg {
+  overflow: visible;
+  background: transparent;
+  display: block;
+}
+
+/* Importante para animar transformaciones en elementos SVG */
+.estrella-svg .capa-centro,
+.estrella-svg .capa-externa,
+.estrella-svg .capa-media,
+.estrella-svg #estrella-magenta,
+.estrella-svg .estrella-dorada-anim {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Pulso en la estrella interna */
+.estrella-svg .capa-centro {
+  animation: pulso-centro 2.2s ease-in-out infinite;
+}
+
+/* Transición suave al pasar el ratón */
+.estrella-svg .capa-externa {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.estrella-wrap:hover .capa-externa,
+.estrella-svg:hover .capa-externa {
+  transform: rotate(18deg) scale(1.04);
+}
+
+@keyframes pulso-centro {
+  0%, 100% {
+    transform: scale(1);
   }
-  to {
-    opacity: 1;
-  }
-}
-
-@keyframes chockyModalIn {
-  from {
-    opacity: 0;
-    transform: translateY(18px) scale(0.97);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-@keyframes chockyDrawerIn {
-  from {
-    opacity: 0;
-    transform: translateX(100%);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-.animate-chocky-card {
-  animation: chockyFadeUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.animate-chocky-backdrop {
-  animation: chockyFadeIn 0.22s ease-out both;
-}
-
-.animate-chocky-modal {
-  animation: chockyModalIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.animate-chocky-drawer {
-  animation: chockyDrawerIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate-chocky-card,
-  .animate-chocky-backdrop,
-  .animate-chocky-modal,
-  .animate-chocky-drawer {
-    animation: none !important;
+  50% {
+    transform: scale(1.12);
   }
 }

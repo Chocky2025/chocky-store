@@ -54,8 +54,8 @@ export function EstrellaNeon({ size = 240, className = "" }: EstrellaProps) {
         <g className="capa-centro">
           <polygon
             points="120,66 135,100 172,104 145,130 152,167 120,149 88,167 95,130 68,104 105,100"
-            fill="#ff2a85"
-            stroke="#ff2a85"
+            fill="#a855f7"
+            stroke="#a855f7"
             strokeWidth="4"
             strokeLinejoin="miter"
           />

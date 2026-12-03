@@ -47,7 +47,7 @@ export function HoodieVisual({
           bgBottom: "#0a0a0d",
           hoodieFill: "#121216",
           hoodieStroke: "#e4e4e7",
-          accent: "#ff2a85",
+          accent: "#a855f7",
           pocketStroke: "#27272a",
         };
 

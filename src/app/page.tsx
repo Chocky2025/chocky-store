@@ -693,7 +693,7 @@ export default function HomePage() {
                             onClick={() => handleSelectColor(item._id, col.name)}
                             className={`flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-bold border transition-colors ${
                               activeColor === col.name
-                                ? "border-[#ff2a85] bg-white/10 text-white"
+                                ? "border-[#a855f7] bg-white/10 text-white"
                                 : "border-white/15 bg-transparent text-zinc-400 hover:border-white/40"
                             } disabled:opacity-40`}
                           >

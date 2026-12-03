@@ -33,7 +33,7 @@ export function EstrellaNeon({ size = 240, className = "" }: EstrellaProps) {
           <polygon
             points="120,14 151,82 225,91 171,142 185,216 120,180 55,216 69,142 15,91 89,82"
             fill="none"
-            stroke="#ff2a85"
+            stroke="#a855f7"
             strokeWidth="14"
             strokeLinejoin="miter"
           />

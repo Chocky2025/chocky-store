@@ -29,8 +29,8 @@ export function HoodieVisual({
           bgTop: "#1a0e18",
           bgBottom: "#0b0b0f",
           hoodieFill: "#1c1922",
-          hoodieStroke: "#ff2a85",
-          accent: "#ff2a85",
+          hoodieStroke: "#a855f7",
+          accent: "#a855f7",
           pocketStroke: "#3a2b3d",
         }
       : variant === "tour"

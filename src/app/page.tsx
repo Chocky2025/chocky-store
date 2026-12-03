@@ -98,7 +98,7 @@ function normalizeColors(
   if (!Array.isArray(raw) || raw.length === 0) {
     return [
       { name: "Negro", hex: "#141418" },
-      { name: "Magenta", hex: "#ff2a85" },
+      { name: "Magenta", hex: "#a855f7" },
       { name: "Oro", hex: "#ffd500" },
     ];
   }

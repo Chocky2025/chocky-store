@@ -335,7 +335,7 @@ export function StoreFront() {
   return (
     <div className="min-h-screen bg-[#070709] text-white selection:bg-[#ff2a85] selection:text-white overflow-x-hidden">
       {toastMsg && (
-        <div className="fixed bottom-5 right-5 z-50 border border-[#ff2a85] bg-[#121016]/95 px-4 py-3 text-xs font-bold tracking-widest uppercase text-white shadow-[0_0_25px_rgba(255,42,133,0.45)]">
+        <div className="fixed bottom-5 right-5 z-50 border border-[#a855f7] bg-[#121016]/95 px-4 py-3 text-xs font-bold tracking-widest uppercase text-white shadow-[0_0_25px_rgba(255,42,133,0.45)]">
           {toastMsg}
         </div>
       )}
